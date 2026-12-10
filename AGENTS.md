@@ -1,7 +1,8 @@
 # AGENTS.md
 
 ## Commands
-- `npm start` - Run dev server with tsx watch (hot reload)
+- `npm start` - Run the server with tsx, loading `.env` if present (Node >= 22.9)
+- `npx tsc` - Type-check (no emit)
 - No build/lint/test commands configured
 
 ## Code Style

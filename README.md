@@ -3,3 +3,14 @@
 This project is a boilerplate for the [Integrate Mastra in your Express project](https://mastra.ai/guides/v1/getting-started/express) guide.
 
 It does not include Mastra as you'll learn how to do that in the guide.
+
+## Usage
+
+Requires Node.js 22.9 or later.
+
+```shell
+npm install
+npm start
+```
+
+Environment variables (e.g. `OPENAI_API_KEY`) are loaded from a `.env` file in the project root if it exists.
